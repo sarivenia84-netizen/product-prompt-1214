@@ -1,6 +1,6 @@
 """Product Photo Prompt Formula — turns any small product into a studio-quality e-commerce photo."""
 
-ENTRY_TEXT = """A premium e-commerce product photography prompt template designed to transform any small item into a market-ready studio image. This formula generates a complete photographic specification featuring a [product] as the central subject positioned on a [surface/background] background surface, captured from a [camera angle] perspective with professional composition. The technical specifications include [lens/aperture] aperture settings for controlled depth of field, [lighting setup] lighting arrangement for flawless illumination, and [style] style styling for brand consistency. The output is optimized at [aspect ratio] aspect ratio for major e-commerce platforms, ensuring the [product] presents beautifully and professionally to potential customers."""
+ENTRY_TEXT = "Studio e-commerce photo of a [PRODUCT], [COLOR/MATERIAL] on [SURFACE], background [BACKGROUND], [KEY LIGHT] key light, [FILL] fill light, [RIM LIGHT] rim light; [CAMERA ANGLE] angle, [LENS] lens at [APERTURE], sharp focus, soft shadow under the product, [STYLE] style, true-to-life colors, [ASPECT RATIO] aspect ratio. Example: vintage brass pocket watch on polished walnut block against seamless light-gray sweep; large softbox key 45° camera-left, white reflector fill camera-right, subtle warm rim light behind; 30° three-quarter eye-level angle, 100mm macro lens at f/8; clean minimalist catalog look, 1:1"
 
 def main():
     import os
